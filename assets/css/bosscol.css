@@ -929,3 +929,7 @@ a.bc-doc:hover { border-color: var(--bc-accent-decor); transform: translateY(-2p
   }
   .bc-js .bc-reveal { opacity: 1; transform: none; }
 }
+
+/* Фото продукции BOSSCOL */
+.bc-plank__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bc-product__media img.bc-product__img { object-fit: contain; background: #ffffff; padding: 7%; }
